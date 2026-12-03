@@ -1,0 +1,14 @@
+{
+  "name": "claude-mods",
+  "owner": {
+    "name": "quasar2yh"
+  },
+  "description": "Claude Code 데스크톱 앱용 테마·UI 모드 모음",
+  "plugins": [
+    {
+      "name": "neon-cosmos",
+      "source": "./plugins/neon-cosmos",
+      "description": "사이버펑크 우주 테마: 네온 색상, 움직이는 우주 배경, 네온 말풍선, 신스 효과음, 세션 토큰·5시간·7일 사용량 바"
+    }
+  ]
+}
