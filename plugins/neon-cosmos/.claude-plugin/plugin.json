@@ -1,1 +1,1 @@
-{ "name": "neon-cosmos", "version": "0.1.0", "description": "사이버펑크 우주 테마: 네온 색상, 움직이는 우주 배경, 네온 말풍선, 신스 효과음, 사용량 바", "types": "./types/index.d.ts" }
+{ "name": "neon-cosmos", "version": "0.2.0", "description": "천구의 테마: 금빛 성도와 천문시계 배경이 작업 상태와 5시간 한도를 실시간으로 보여 주고, 차분한 말풍선과 오르골 효과음을 더해요", "types": "./types/index.d.ts" }
